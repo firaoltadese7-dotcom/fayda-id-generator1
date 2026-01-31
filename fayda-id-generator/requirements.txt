@@ -1,0 +1,6 @@
+flask==3.0.2
+Pillow==10.2.0
+pytesseract==0.3.10
+pymupdf==1.23.8
+ethiopian-date==0.2.3
+gunicorn==21.2.0
