@@ -1,3 +1,4 @@
+# render.yaml - FULL CORRECT VERSION
 services:
   - type: web
     name: fayda-id-generator
